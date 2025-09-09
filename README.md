@@ -92,6 +92,27 @@ With the Standard plan, create enhanced unit tests to evaluate your code functio
 
 For more information, see the documentation for <a href="https://cloud.ibm.com/docs/watsonx-code-assistant?topic=watsonx-code-assistant-wca-generate-test" target="_blank">Generating unit tests</a>. 
 
+# Contributing
+
+This repository serves as a central hub for documentation and issue tracking for IBM watsonx Code Assistant. It does not contain the source code for the product itself. We welcome contributions to improve the documentation and help us track issues effectively.
+
+## Repository Structure
+
+The repository is organized as follows:
+
+- `images/`: Contains images and GIFs used in the `README.md` file to demonstrate the features of watsonx Code Assistant.
+- `product-licenses/`: Includes the license files for various components of the watsonx Code Assistant product.
+- `wca/`: Contains product-specific documentation and assets, such as those for the VS Code extension.
+
+## How to Contribute
+
+We appreciate your help in making our documentation better and identifying issues. Here’s how you can contribute:
+
+- **Reporting Issues**: If you encounter a bug or have a suggestion for a new feature, please open an issue in the [issue tracker](https://github.com/ibm/watsonx-code-assistant/issues). Provide as much detail as possible, including steps to reproduce the issue and your environment setup.
+- **Improving Documentation**: If you find errors in the documentation or have suggestions for improvements, you can either open an issue or create a pull request with your proposed changes.
+
+We look forward to your contributions!
+
 # Setup
 
 Provision a watsonx Code Assistant service instance on IBM Cloud for your organization to get the best performance and the full set of features. Or for individuals, you can use watsonx Code Assistant Individual to access a local IBM Granite model. 
