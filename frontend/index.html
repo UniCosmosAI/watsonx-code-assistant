@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watsonx Code Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Watsonx Code Assistant</h1>
+        <div class="tabs">
+            <button class="tablink" onclick="openTab(event, 'completion')">Code Completion</button>
+            <button class="tablink" onclick="openTab(event, 'docs')">Generate Docs</button>
+            <button class="tablink" onclick="openTab(event, 'bugs')">Detect Bugs</button>
+        </div>
+
+        <div id="completion" class="tabcontent">
+            <h3>Code Completion</h3>
+            <textarea id="completion-input" placeholder="Enter your code context..."></textarea>
+            <button onclick="codeCompletion()">Complete Code</button>
+            <pre id="completion-output"></pre>
+        </div>
+
+        <div id="docs" class="tabcontent" style="display:none">
+            <h3>Generate Docs</h3>
+            <textarea id="docs-input" placeholder="Enter your code to document..."></textarea>
+            <input type="text" id="docs-language" placeholder="Enter the language (e.g., python)">
+            <button onclick="generateDocs()">Generate</button>
+            <pre id="docs-output"></pre>
+        </div>
+
+        <div id="bugs" class="tabcontent" style="display:none">
+            <h3>Detect Bugs</h3>
+            <textarea id="bugs-input" placeholder="Enter your code to debug..."></textarea>
+            <input type="text" id="bugs-language" placeholder="Enter the language (e.g., python)">
+            <button onclick="detectBugs()">Detect</button>
+            <pre id="bugs-output"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
